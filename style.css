@@ -1,0 +1,12 @@
+.logo-image{
+    border: 2px solid black;
+    width: 200px;
+}
+
+.ul{
+    list-style: none; display: flex; position: relative; gap: 10%; padding-top: 20%;
+}
+.bi{
+    border: 2px solid black;
+    width: 100%; height: 600px;
+}
